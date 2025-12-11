@@ -1,0 +1,14 @@
+{
+  "name": "eigenda-decoder",
+  "version": "1.0.0",
+  "description": "EigenDA Certificate Decoder and Verifier",
+  "main": "decode_eigenda_cert.js",
+  "scripts": {
+    "start": "node decode_eigenda_cert.js",
+    "decode": "node decode_eigenda_cert.js"
+  },
+  "dependencies": {
+    "ethers": "^6.9.0",
+    "rlp": "^3.0.0"
+  }
+}
